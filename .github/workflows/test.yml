@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:  # release.yml runs these tests before publishing
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PIXLET_VERSION: v0.56.0
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Pixlet
+        run: |
+          mkdir "$RUNNER_TEMP/pixlet"
+          curl -fsSL "https://github.com/tronbyt/pixlet/releases/download/${PIXLET_VERSION}/pixlet_${PIXLET_VERSION}_linux-amd64.tar.gz" \
+            | tar -xz -C "$RUNNER_TEMP/pixlet"
+          sudo install "$RUNNER_TEMP/pixlet/pixlet" /usr/local/bin/pixlet
+          # Without a working Pixlet the render tests would be skipped, so fail here.
+          pixlet version
+
+      - run: make lint
+      - run: make test
+
+      - name: Check that the release zip builds
+        run: make dist

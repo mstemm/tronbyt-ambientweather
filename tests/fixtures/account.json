@@ -1,0 +1,17 @@
+[
+  {
+    "macAddress": "00:00:00:00:00:01",
+    "info": {"name": "Cabin", "coords": {"coords": {"lat": 40.0, "lon": -100.0}}},
+    "lastData": {"dateutc": 1588131960000, "tempf": 12.3, "humidity": 40, "tz": "America/Chicago"}
+  },
+  {
+    "macAddress": "00:00:00:00:00:02",
+    "info": {"name": "Test Station", "coords": {"coords": {"lat": 40.0, "lon": -100.0}}},
+    "lastData": {
+      "dateutc": 1588131960000, "tempf": 78.5, "humidity": 58, "feelsLike": 78.5, "dewPoint": 62.5,
+      "tempinf": 79.8, "humidityin": 52, "winddir": 225, "windspeedmph": 7.8, "windgustmph": 9.2,
+      "dailyrainin": 0.56, "baromrelin": 29.91, "baromabsin": 29.1, "uv": 1, "solarradiation": 286.4,
+      "tz": "America/New_York"
+    }
+  }
+]
