@@ -1,0 +1,11 @@
+[
+  {
+    "macAddress": "00:00:00:00:00:03",
+    "info": {"name": "Extreme", "coords": {"coords": {"lat": -40.0, "lon": 170.0}}},
+    "lastData": {
+      "dateutc": 1588131960000, "tempf": -28.4, "humidity": 100, "tempinf": 100.4, "humidityin": 100,
+      "winddir": 0, "windspeedmph": 112.6, "dailyrainin": 12.34, "baromrelin": 30.99, "uv": 12,
+      "solarradiation": 1234.5, "tz": "Pacific/Auckland"
+    }
+  }
+]

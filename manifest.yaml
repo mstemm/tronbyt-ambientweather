@@ -1,0 +1,13 @@
+---
+id: ambient-weather
+name: Ambient Weather
+summary: WS-2902 weather console
+desc: Shows an ambientweather.net station in the style of the WS-2902D console, with a shorter version for 64x32 displays. Indoor readings need API keys and a 128x64 display.
+author: mstemm
+fileName: ambient_weather.star
+packageName: ambientweather
+recommendedInterval: 1
+supports2x: true
+category: weather
+tags:
+  - weather
